@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this software or manuscript, please cite it as below."
+title: "Sharp Non-Asymptotic Shadow-Energy Geometry, Symmetric Splitting Metrics, Nonlinear Peano-Kernel Defects, and Conformal Dissipation for Symplectic Integrators"
+authors:
+  - family-names: "Eriksson"
+    given-names: "Lluis"
+    affiliation: "Independent Researcher, Östersund, Sweden"
+    email: "editor@airr.science"
+date-released: "2026-11-29"
+version: "1.0.0"
+license: "MIT"
+url: "https://airr.science/papers/ARR-2026-3QE5CNAMRJ8TCSBT/"
+repository-code: "https://github.com/lluiseriksson/symplectic-shadow-energy-geometry"

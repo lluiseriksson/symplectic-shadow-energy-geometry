@@ -1,0 +1,73 @@
+{
+  "theorem_2_1": {
+    "n_checks": 75,
+    "max_ikdk_drift": 1.958961926305944e-15,
+    "max_idkd_drift": 2.0570657308160507e-15,
+    "max_ise_drift": 1.6925842390490292e-15,
+    "max_modH_flow_err": 2.320533777678614e-14,
+    "max_kdk_env_viol": 0.0,
+    "max_se_env_viol": 0.0,
+    "max_ee_id_err": 1.2126848682908433e-14,
+    "max_im_H_drift": 5.2773822227220444e-15,
+    "max_phase_viol": 0.0
+  },
+  "theorem_3_1": {
+    "n_checks": 60,
+    "max_diag_sym_err": 2.220446049250313e-16,
+    "max_G_inv_err": 5.038575412896122e-16,
+    "max_split_env_viol": 0.0
+  },
+  "theorem_4_1": {
+    "n_checks": 60,
+    "max_kdk_peano_err": 1.3040733967469996e-14,
+    "max_im_peano_err": 1.526600005770666e-14,
+    "max_kdk_m3_viol": 0.0,
+    "max_im_m3_viol": 0.0,
+    "max_cubic_ratio_err": 2.883508522558663e-15
+  },
+  "theorem_5_1": {
+    "n_checks": 60,
+    "max_conf_det_err": 2.220446049250313e-16,
+    "max_conf_under_mod_err": 3.3306690738754696e-16,
+    "max_conf_opt_viol": 1.2514277503150595e-08,
+    "max_conf_diss_err": 1.1102230246251565e-15
+  },
+  "bench_rows": [
+    {
+      "theta": 0.2,
+      "kdk_excursion": 0.010101010101010104,
+      "verlet_kappa_m1": 0.010101010101008168,
+      "yoshida4_kappa_m1": 0.00012537231641895907,
+      "suzuki4_kappa_m1": 1.1519674359972143e-05,
+      "eta_star": 0.40337697559767227,
+      "rho_star": 0.817349502631302
+    },
+    {
+      "theta": 0.5,
+      "kdk_excursion": 0.06666666666666667,
+      "verlet_kappa_m1": 0.06666666666666665,
+      "yoshida4_kappa_m1": 0.005710286278554522,
+      "suzuki4_kappa_m1": 0.0004639854511940822,
+      "eta_star": 1.0567107259329636,
+      "rho_star": 0.5895738076846547
+    },
+    {
+      "theta": 0.8,
+      "kdk_excursion": 0.19047619047619052,
+      "verlet_kappa_m1": 0.19047619047619047,
+      "yoshida4_kappa_m1": 0.04991129696476193,
+      "suzuki4_kappa_m1": 0.003224788492869335,
+      "eta_star": 1.871277758870802,
+      "rho_star": 0.39233513059862585
+    },
+    {
+      "theta": 1.2,
+      "kdk_excursion": 0.5625,
+      "verlet_kappa_m1": 0.5625,
+      "yoshida4_kappa_m1": 0.5138095775662574,
+      "suzuki4_kappa_m1": 0.018579884401548563,
+      "eta_star": 3.8918202981106265,
+      "rho_star": 0.14285714285714288
+    }
+  ]
+}
